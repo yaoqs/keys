@@ -1,18 +1,25 @@
 # keys
 
-个人常用软件的key、注册码、license及注册机等
+**个人常用软件的key、注册码、license及注册机等。本列表源于个人兴趣爱好收集整理。本列表持续更新。**
 
-- **作者**：要庆生（Copyright © 2019-2026）
-- **代码许可**：[![GitHub license](https://badgen.net/github/license/yaoqs/keys)](https://github.com/yaoqs/keys/blob/master/LICENSE) [![GitHub license](https://img.shields.io/github/license/yaoqs/keys.svg)](https://github.com/yaoqs/keys/blob/master/LICENSE)
-- **内容许可**：[CC BY-SA 4.0](http://creativecommons.org/licenses/by-sa/4.0/)
-- 🐛 提交问题：[GitHub Issues](https://github.com/yaoqs/keys/issues)
-- 🔄 贡献内容：[Pull Requests](https://github.com/yaoqs/keys/pulls)
+- **作者**：要庆生（Copyright © 2019-2026）[![Contributors](https://img.shields.io/github/contributors/yaoqs/keys?style=flat-square&logo=opensourceinitiative&logoColor=white&label=Contributors)](https://github.com/yaoqs/keys/graphs/contributors)
+- **代码许可**：[![GitHub license](https://badgen.net/github/license/yaoqs/keys)](https://github.com/yaoqs/keys/blob/master/LICENSE)
+- **内容许可**：[![GitHub license](https://img.shields.io/github/license/yaoqs/keys.svg)](https://github.com/yaoqs/keys/blob/master/LICENSE)
+- 🐛 提交问题：[![Issues](https://img.shields.io/github/issues/yaoqs/keys?style=flat-square&logo=sentry&logoColor=white)](https://github.com/yaoqs/keys/issues)
+- 🔄 贡献内容：[![Pull Requests](https://img.shields.io/badge/pulls-Pull_Requests-00A4FF?style=flat-square&label=🔄%20+pulls&logoColor=white)](https://github.com/yaoqs/keys/pulls)
 - 📧 邮件反馈：<a target="_blank" href="http://mail.qq.com/cgi-bin/qm_share?t=qm_mailme&email=m_L69OroxPj1qqKjrdvq6rX49PY" style="text-decoration:none;"><img src="http://rescdn.qqmail.com/zh_CN/htmledition/images/function/qm_open/ico_mailme_01.png"/></a>
-- ⭐**如果这个项目对您有帮助，请给个⭐Star支持一下！**
-- 🍴[fork](https://github.com/yaoqs/keys/fork)
-- 免责声明：此项目仅供学习交流使用，严禁用于商业用途及其他非法目的，请在24小时之内删除！如有侵权，请联系删除。
+- ⭐**如果这个项目对您有帮助，请给个⭐Star支持一下！**[![GitHub Stars](https://img.shields.io/github/stars/yaoqs/keys?style=flat-square&logo=github&logoColor=white&label=Stars)](https://github.com/yaoqs/keys/stargazers)
+- 🍴Forks:[![fork](https://img.shields.io/github/forks/yaoqs/keys?style=flat-square&logo=github&logoColor=white&label=Forks)](https://github.com/yaoqs/keys/fork)
+- 🔄最近更新：[![Last Commit](https://img.shields.io/github/last-commit/yaoqs/keys?style=flat-square&logo=git&label=Updated)](https://github.com/yaoqs/keys/commits)
+- ![](https://hits.dwyl.com/yaoqs/keys.svg?style=flat-square&theme=dark)
+![](https://views.whatilearened.today/views/github/yaoqs/keys.svg)
+- 📢 Disclaimer：此项目仅供学习交流使用，严禁用于商业用途及其他非法目的，请在24小时之内删除！本项目由个人基于兴趣爱好进行收集与整理，所收录内容均来源于互联网公开渠道，未对原始内容进行任何二次修改。相关内容的版权及其他合法权益均归原作者及相关权利方所有。本项目仅用于个人学习、研究与交流，不代表对所收录内容的推荐、认可、授权或商业使用许可。本项目所提供的内容仅供学习与研究使用，请在遵守相关法律法规及版权规定的前提下合理使用。对于下载或获取的相关内容，请在研究后及时删除。如所收录内容涉及版权、商标、隐私或其他合法权益问题，请联系项目维护者进行反馈。经核实后，我们将及时采取删除、调整或其他适当处理措施。
 
-[![Stargazers over time](https://starchart.cc/yaoqs/keys.svg?variant=adaptive)](https://starchart.cc/yaoqs/keys)
+---
+
+[![Star History](https://shieldcn.dev/chart/github/stars/yaoqs/keys.svg)](https://starchart.cc/yaoqs/keys)
+
+---
 
 <!-- TOC -->
 
@@ -50,7 +57,8 @@
    1. [sql2012](#sql2012)
 6. [winhex](#winhex)
 7. [IDA](#ida)
-      1. [ida 9.1 pro](#ida-91-pro)
+   1. [ida 7.0 pro](#ida-70-pro)
+   2. [ida 9.1 pro](#ida-91-pro)
 8. [cd iso](#cd-iso)
    1. [WinISO5.3版的注册码](#winiso53版的注册码)
    2. [winiso reg.reg](#winiso-regreg)
@@ -77,8 +85,12 @@
 
 <!-- /TOC -->
 
+---
+
 ## 网站
 
+- [看雪论坛](https://www.52pojie.cn/)
+- [吾爱破解论坛](https://www.52pojie.cn/)
 - [亦是美网络](http://www.yishimei.cn/)提供大量软件、资源的安装、注册激活等教程
 
 ## Windows/office
@@ -146,7 +158,7 @@ Flyby11 更适合用于本机硬盘升级安装 (无需 U 盘)。Flyby11 的核�
 
 ### Windows和Office的MAK密钥
 
-```
+```txt
 产品密钥:NQTJT-Q9PQR-2C9MJ-4FXQ7-JQKR4
 类型描述:Win 10 RTM Enterprise
 Volume:MAK 剩余次数:22117
@@ -284,7 +296,6 @@ Volume:MAK 剩余次数:22117
 - W2JJW-4KYDP-2YMKW-FX36H-QYVD8
 
 ### Microsoft Visio 2010
-
 
 安装序列号：
 
@@ -430,7 +441,7 @@ f9141fe9b383ce10abb9ed6d61be1f4b52e0777efdbaa0c9608eb9
 9f075b0c716d7203d0b5e1e5ced22523726d8ec919c13662850743
 ```
 
-```
+```RarReg.key
 RAR registration data
 State Grid Corporation Of China
 50000 PC usage license
@@ -446,9 +457,7 @@ c9ffbc159bf2640ad5d9b88f8fa9d9cbf2b7e5b022a21938465244
 
 ## MICROSOFT SQL SERVER
 
-
 ### sql2012
-
 
 - MICROSOFT SQL SERVER 2012 企业核心版激活码序列号	: FH666-Y346V-7XFQ3-V69JM-RHW28
 - MICROSOFT SQL SERVER 2012 商业智能版激活码序列号	: HRV7T-DVTM4-V6XG8-P36T4-MRYT6
@@ -460,7 +469,8 @@ c9ffbc159bf2640ad5d9b88f8fa9d9cbf2b7e5b022a21938465244
 ## winhex
 
 user.txt
-```
+
+```user.txt
 Name: Ponsonnet Olivier
 Addr: Ponsonnet@Olivium.Fr
 Addr: 13 Rue Charle Nodier, Paris, France
@@ -469,7 +479,7 @@ Data: D5AC9B02BB3B99A4C419877AC2324A33
 Cksm: E736053A
 ```
 
-```
+```user.txt
 Name: "LCG"
 Addr: "www.52pojie.cn"
 Addr: "52pojie.cn"
@@ -480,6 +490,7 @@ Cksm: 1C8E0BDA
 
 ## IDA
 
+### ida 7.0 pro
 
 ```ida.key
 HEXRAYS_LICENSE 7.0
@@ -507,10 +518,11 @@ S:igmMBSDuvPoA7/ZcutfE86pf8A9Gr4yjyjHEElmLwDPMy0ec7jgndf05prvG/PSL+mkvoCWumIoW
 S:FijwFFPXkrYVHFx/bDEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
 ```
 
-#### ida 9.1 pro
+### ida 9.1 pro
 
-https://bbs.kanxue.com/thread-285999.htm
-```
+[看雪](https://bbs.kanxue.com/thread-285999.htm)
+
+```txt
 magnet:?xt=urn:btih:f24cfadb8a66b343bf1ff4f0c1386a5f6991c818&dn=ida91
 
 All hashes (sh256)
@@ -522,15 +534,12 @@ e0f41d622153aea72c44a03e9c5b4970c90c46d89e120fd5634da30394ebe4f4 ida-pro_91_x64m
 
 ## cd iso
 
-
 ### WinISO5.3版的注册码
-
 
 - 注册名	: Jim Jia
 - 注册码	: 311FB9003A8A9E0E92F08FF487297B485E45F124D9DD0D84
 
 ### winiso reg.reg
-
 
 ```reg
 Windows Registry Editor Version 5.00
@@ -549,7 +558,6 @@ Windows Registry Editor Version 5.00
 ```
 
 ### ultraiso reg.reg
-
 
 - 用户名 李明
 
@@ -639,6 +647,7 @@ G22axCUdYCwFxtS7fSc9MvDd5Mhuf5XipEfoAq1AozG1HsoBXV
 ## 便携式文件夹加密器 5.43 注册信息
 
 一款免费的文件夹加密软件，可以方便地加密任意文件夹,并且支持U盘加密，移动硬盘加密。使用介绍：
+
 1. 采用最新的加密技术,可以方便快捷地加密任意文件夹,U盘及移动硬盘
 2. 成熟的256位BlowFish加密算法能有效地保护您
 
@@ -647,7 +656,7 @@ G22axCUdYCwFxtS7fSc9MvDd5Mhuf5XipEfoAq1AozG1HsoBXV
 
 ## Xshell.4.Commercial.v4.0.0092-TE
 
-```
+```txt
 Name	: Use Anything You Want
 Company	: Use Anything You Want
 Serial	: 690313-111999-999313
@@ -689,6 +698,7 @@ Winamp Pro >5.0
 ## IDM(internet download manager)
 
 - [IDM-Activation-Script](https://github.com/lstprjct/IDM-Activation-Script)
+
 ```powershell
 #powershell
 iex(irm is.gd/idm_reset)
@@ -698,17 +708,20 @@ irm https://massgrave.dev/ias | iex
 
 ## NetSetMan Pro
 
-```
+```txt
 [NetSetMan Pro 5.x License]
 Registration=qA7/SUgvlrQRgoNmdC7Fxg==
 ```
+
 以上内容保存为lic.dat文件放置在netsetman pro安装目录下
 
 ## AcrobatDCPro_2022.001.20085_Crack
-按照目录下[readme.txt](AcrobatDCPro_2022.001.20085_Crack/readme.txt)中的提示，激活即可。
+
+按照目录下[readme.txt](<AcrobatDCPro_2022.001.20085_Crack/readme.txt>)中的提示，激活即可。
 
 ## NI LabVIEW
 
 双击目录下激活程序，根据安装模块逐一激活即可
+
 - [1.1](<NI LabVIEW/NI License Activator 1.1.exe>)
 - [1.2](<NI LabVIEW/NI_Lic_Act_1.2.exe>)
